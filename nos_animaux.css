@@ -1,0 +1,45 @@
+.image_humbergeur {
+  margin-top: 15px;
+  margin-left: 15px;
+  width: 50px;
+  height: 50px;
+  transition: 0.5s ease;
+}
+
+.image_humbergeur:hover {
+  cursor: pointer;
+  transform: rotate(180deg);
+}
+
+.contenu_div_au_click {
+  margin-top: 15px;
+  align-content: center;
+  width: 250px;
+  height: 85vh;
+  background: rgb(211, 211, 211);
+  /*filter: blur(5px);*/
+  border-radius: 5px;
+  transform: translateX(-250px);
+  transition: 0.5s ease;
+}
+
+.ul {
+  filter: blur(0px);
+}
+
+li {
+  font-size: 25px;
+  text-align: start;
+  margin: 20px;
+  list-style-type: none;
+  transition: 0.5s ease;
+}
+
+li:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.show_div {
+  transform: translateX(0);
+}

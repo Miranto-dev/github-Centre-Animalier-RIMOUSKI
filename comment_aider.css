@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: -10px;
+  width: 97%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 25px;
+  flex-wrap: wrap;
+  background-color: rgb(255, 255, 255);
+  z-index: 1;
+}
+
+.div0 {
+  color: brown;
+}
+
+#para2 {
+  font-size: 10px;
+  letter-spacing: 15px;
+}
+
+.item_ul {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.item_li {
+  position: relative;
+  margin-top: 15px;
+  font-size: 12px;
+  text-align: center;
+  font-weight: bold;
+  list-style-type: none;
+  transition: 0.5s ease-out;
+}
+
+.item_li:hover,
+a:hover {
+  scale: 1.1;
+  color: brown;
+  cursor: pointer;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.conteneur_section_heros {
+  position: relative;
+  margin-top: 110px;
+  background-image: url(/Comment_aider/Banniére_comment_aider.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+  align-content: center;
+}
+.conteneur_items_heros {
+  margin: auto;
+  text-align: center;
+  width: 100%;
+}
+
+.titre_h2_dans_heros {
+  position: relative;
+  color: white;
+  font-size: 45px;
+}
+
+.paragraphe_dans_section_heros {
+  position: relative;
+  margin-top: 25px;
+  color: white;
+  font-size: 15px;
+}
+
+.boutton_en_savoir_plus {
+  margin-top: 25px;
+  /*margin-left: 85px;*/
+  padding: 10px;
+  width: 300px;
+  color: white;
+  font-size: 20px;
+  border: 2px solid white;
+  background-color: #ffffff00;
+  transition: 0.5s ease;
+}
+
+.boutton_en_savoir_plus:hover {
+  cursor: pointer;
+  color: black;
+  background-color: white;
+}
+
+.conteneur_principale_carte {
+  margin-top: 150px;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+  background-position: left;
+  background-size: 100%;
+  padding: 50px;
+  /*padding: 35px;
+  height: 50%;*/
+}
+
+.paragraphe_accroche_dans_conteneur_ppl_carte {
+  position: relative;
+  margin-bottom: 35px;
+  font-size: 25px;
+  color: #606c38;
+  text-align: center;
+}
+
+.conteneur_secondaire_carte {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.item_carte {
+  text-align: center;
+  width: 500px;
+  padding: 10px;
+  background-color: white;
+}
+
+.logo {
+  position: relative;
+  margin: auto;
+  width: 70px;
+}
+
+.paragraphe_carte {
+  margin-top: 15px;
+}
+
+.boutton {
+  margin-top: 10px;
+  padding: 10px;
+  width: 200px;
+  background-color: #b6ccfe;
+  border-color: #b6ccfe;
+  border-radius: 15px;
+  color: black;
+  font-weight: bold;
+  transition: 0.5s ease;
+}
+
+.boutton:hover {
+  scale: 1.1;
+}
+
+.div_footer {
+  position: relative;
+  margin-top: 150px;
+  margin-bottom: 45px;
+  background-color: rgba(255, 255, 255, 0.595);
+}
+
+.titre_h2_du_div_footer,
+.paragraphe_du_div_footer {
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+
+.titre_h2_du_div_footer {
+  font-size: 35px;
+}
+
+.div_image_dans_div_footer {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.image_footer {
+  width: 450px;
+  height: 350px;
+}
+
+@media screen and (min-width: 374px) and (max-width: 950px) {
+  body {
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .header,
+  .item_ul {
+    text-align: center;
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .conteneur_section_heros {
+    padding: 30px;
+  }
+  .item_carte {
+    width: 350px;
+    margin-top: 35px;
+  }
+  .logo {
+    position: relative;
+    margin: auto;
+    width: 50px;
+  }
+  .image_footer {
+    width: 350px;
+    height: 250px;
+  }
+}
+
+@media screen and (min-width: 951px) and (max-width: 1200px) {
+  .header,
+  .item_ul {
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .logo {
+    position: relative;
+    margin: auto;
+    width: 70px;
+  }
+  .image_footer {
+    width: 350px;
+    height: 250px;
+  }
+}

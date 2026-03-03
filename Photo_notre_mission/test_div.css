@@ -1,0 +1,21 @@
+.conteneur {
+  margin: auto;
+  background-color: bisque;
+  width: 1000px;
+  height: 500px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.item_1 {
+  width: 100px;
+  height: 50px;
+  background-color: rgb(26, 255, 87);
+}
+
+.item_2 {
+  width: 100px;
+  height: 50px;
+  background-color: rgb(17, 144, 255);
+}

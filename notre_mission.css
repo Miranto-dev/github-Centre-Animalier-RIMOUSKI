@@ -1,0 +1,525 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: -10px;
+  width: 97%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 25px;
+  flex-wrap: wrap;
+  background-color: white;
+  z-index: 1;
+}
+
+.div0 {
+  color: brown;
+}
+
+#para2 {
+  font-size: 10px;
+  letter-spacing: 15px;
+}
+
+.item_ul {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.item_li {
+  position: relative;
+  margin-top: 15px;
+  font-size: 12px;
+  text-align: center;
+  font-weight: bold;
+  list-style-type: none;
+  transition: 0.5s ease-out;
+}
+
+.item_li:hover,
+a:hover {
+  scale: 1.1;
+  color: brown;
+  cursor: pointer;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.div4 {
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 110px;
+  background-image: url(/Photo_notre_mission/banniére_notre_missions.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+}
+
+.para_div4_1 {
+  position: relative;
+  color: white;
+  font-weight: bold;
+  font-size: 45px;
+}
+
+.para_div4_2 {
+  margin-top: 80px;
+  padding: 25px;
+  color: rgb(0, 0, 0);
+  background-color: rgba(255, 255, 255, 0.764);
+}
+
+.bouton_intro {
+  margin-top: 80px;
+  margin-left: 85px;
+  padding: 10px;
+  width: 300px;
+  color: white;
+  font-size: 20px;
+  border: 2px solid white;
+  background-color: #ffffff00;
+  transition: 0.5s ease;
+}
+
+.bouton_intro:hover {
+  cursor: pointer;
+  color: black;
+  background-color: white;
+}
+
+.div_trait {
+  color: #ffc300;
+  width: 100%;
+}
+
+.contexte {
+  margin-top: 200px;
+  display: flex;
+  height: 500px;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+  background-position: left;
+  background-size: 100%;
+  padding: 50px;
+  /*background-size: 5500px;*/
+}
+
+.sous_contexte {
+  position: relative;
+  text-align: start;
+  align-content: center;
+}
+
+.image_contexte {
+  position: relative;
+  left: 2%;
+  top: 25px;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  width: 450px;
+  height: 450px;
+  background-color: rgba(255, 255, 255, 0.901);
+  overflow: hidden;
+}
+
+.div_item {
+  position: relative;
+  width: 500px;
+  -webkit-animation-name: carrousel;
+  -webkit-animation-duration: 15s;
+  -webkit-animation-delay: 0.07ms;
+  -webkit-animation-direction: unset;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-animation-timing-function: ease;
+}
+
+.image_a_trois_contexte {
+  width: 400px;
+  height: 300px;
+  margin: auto;
+  margin-left: 15px;
+  padding: 15px;
+}
+
+@-webkit-keyframes carrousel {
+  0% {
+    right: 0px;
+  }
+  25% {
+    right: 440px;
+  }
+  50% {
+    right: 895px;
+  }
+  100% {
+    right: 0px;
+  }
+}
+
+.paragraphe_de_div_item {
+  position: relative;
+  margin: 25px;
+}
+
+.notre_mission {
+  text-align: center;
+  position: relative;
+  margin-top: 200px;
+}
+
+.contenu_images_personnels {
+  margin-top: 100px;
+}
+
+.contenu_figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.figure {
+  margin-bottom: 25px;
+}
+
+.legende {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.personnel {
+  background-color: white;
+  width: 400px;
+  height: 300px;
+  padding: 15px;
+  box-shadow: 10px 10px 15px gainsboro;
+}
+
+.div6 {
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-around;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.div_logo_nos_valeurs {
+  width: 400px;
+  padding: 15px;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+}
+
+.logo_nos_valeurs {
+  position: relative;
+  width: 100px;
+}
+
+.conteneur_div_logo_nos_actions {
+  width: 400px;
+  height: 100px;
+  padding: 15px;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+}
+
+.conteneur_div_logo_nos_objectifs {
+  width: 400px;
+  padding: 15px;
+  height: 100px;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+}
+
+.logo_building {
+  position: relative;
+  width: 70px;
+  right: 25px;
+}
+
+.logo_dog {
+  position: relative;
+  width: 50px;
+  left: 47px;
+  bottom: 45px;
+}
+
+.logo_briefcase_medical {
+  position: relative;
+  width: 60px;
+  bottom: 170px;
+  right: 100px;
+}
+
+.logo_dove {
+  position: relative;
+  width: 50px;
+  bottom: 120px;
+  left: 35px;
+}
+
+.nos_valeurs,
+.nos_actions,
+.nos_objectifs {
+  text-align: center;
+  padding: 25px;
+  width: 400px;
+  height: 550px;
+  /*margin: auto;*/
+  box-shadow: 12px 10px 15px gainsboro;
+}
+
+.nos_valeurs {
+  margin-top: 100px;
+}
+
+.nos_actions {
+  margin-top: 250px;
+}
+
+.nos_objectifs {
+  margin-top: 400px;
+}
+
+.grand_titre_h2 {
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.class_h3_de_nos_valeurs {
+  padding-top: 20px;
+}
+
+.ul_dans_nos_actions,
+.ul_dans_nos_objectifs {
+  padding-top: 20px;
+}
+
+.div7 {
+  text-align: center;
+  margin-top: 200px;
+  padding: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  height: 250px;
+  background-image: url(ally-griffin-3hsrEvJi_gw-unsplash.jpg_1.jpg);
+  background-position: left;
+  background-size: 100%;
+  padding: 50px;
+}
+
+/*.div_item_footer {
+  position: absolute;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+
+.bonne_action {
+  position: relative;
+  margin-top: 85px;
+  margin-bottom: 15px;
+  width: 200px;
+  height: 85px;
+  padding: 25px;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.901);
+}*/
+
+.div_item_footer {
+  position: absolute;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+
+.bonne_action {
+  position: relative;
+  margin: auto;
+  margin-top: 110px;
+  width: 200px;
+  height: 85px;
+  padding: 25px;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.901);
+}
+
+.bouton_aide {
+  margin-top: 10px;
+  padding: 5px;
+  width: 150px;
+  background-color: white;
+  transition: 0.5s ease;
+}
+
+.bouton_aide:hover {
+  cursor: pointer;
+  color: white;
+  background-color: black;
+}
+
+@media screen and (min-width: 374px) and (max-width: 950px) {
+  body {
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .header,
+  .item_ul {
+    text-align: center;
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .div4 {
+    height: 700px;
+  }
+  .para_div4_1 {
+    position: relative;
+    margin-top: 130px;
+    color: white;
+    font-weight: bold;
+    font-size: 35px;
+  }
+  .para_div4_2 {
+    font-size: 14px;
+  }
+  .bouton_intro {
+    margin: auto;
+    margin-top: 25px;
+    margin-left: 15px;
+    width: 150px;
+    font-size: 14px;
+  }
+  .contexte {
+    height: 750px;
+  }
+  .grand_titre_div5 {
+    text-align: center;
+    font-size: 30px;
+  }
+  .para_div5 {
+    text-align: center;
+  }
+  .image_contexte {
+    margin-top: 45px;
+    width: 380px;
+  }
+  .div_item {
+    width: 380px;
+  }
+  .image_a_trois_contexte {
+    position: relative;
+    width: 350px;
+    height: 280px;
+    margin: auto;
+    padding: 15px;
+  }
+  @-webkit-keyframes carrousel {
+    0% {
+      right: 0px;
+    }
+    25% {
+      right: 385px;
+    }
+    50% {
+      right: 770px;
+    }
+    100% {
+      right: 0px;
+    }
+  }
+  .personnel {
+    margin-top: 55px;
+    width: 320px;
+    height: 280px;
+  }
+  .nos_valeurs,
+  .nos_actions,
+  .nos_objectifs {
+    margin-top: 75px;
+    width: 380px;
+  }
+  .div_logo_nos_valeurs,
+  .conteneur_div_logo_nos_actions,
+  .conteneur_div_logo_nos_objectifs {
+    width: 380px;
+  }
+  .logo_nos_valeurs {
+    width: 105px;
+  }
+  .logo_briefcase_medical {
+    width: 45px;
+    right: 85px;
+  }
+  .logo_building {
+    width: 65px;
+  }
+  .logo_dog {
+    left: 40px;
+  }
+  .logo_dove {
+    width: 35px;
+    left: 25px;
+  }
+  .div7 {
+    background-image: none;
+    height: 490px;
+    margin-bottom: 45px;
+  }
+  .div_item_footer {
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+  }
+  .div_item_footer {
+    margin-top: 150px;
+  }
+
+  .bonne_action {
+    position: relative;
+    margin: auto;
+    margin-top: 20px;
+    width: 200px;
+    height: 85px;
+    padding: 25px;
+    align-items: center;
+    background-color: rgba(255, 187, 0, 0.345);
+  }
+}
+
+@media screen and (min-width: 951px) and (max-width: 1200px) {
+  .header,
+  .item_ul {
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .bouton_intro {
+    margin-top: 40px;
+    margin-left: 30px;
+    min-width: 200px;
+    max-width: 280px;
+  }
+  .grand_titre_div5 {
+    text-align: center;
+  }
+  .div7 {
+    height: 600px;
+  }
+}

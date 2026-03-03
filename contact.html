@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact -- Centre animalier</title>
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="div0">
+        <p class="text" id="para1">[service]</p>
+        <h1 class="text" id="titre_h1">RIMOUSKI</h1>
+        <p class="text" id="para2">CENTRE ANIMALIER</p>
+      </div>
+
+      <ul class="item_ul">
+        <li class="item_li"><a href="index.html">ACCUEIL</a></li>
+        <li class="item_li">
+          <a href="nos_animaux.html" id="lien">Nos ANIMAUX</a>
+        </li>
+        <li class="item_li">
+          <a href="notre_missions.html" id="lien">Notre MISSION</a>
+        </li>
+        <li class="item_li">
+          <a href="comment_aider.html" id="lien">COMMENT AIDER</a>
+        </li>
+        <li class="item_li"><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="conteneur_texte_introduction">
+      <h1 class="grand_titre_h1">Contactez le Centre Animalier de Rimouski</h1>
+      <p class="paragraphe_intro">
+        Une question, une demande d'adoption ou envie de nous aider? <br />
+        Notre équipe est à votre écoute et vous répondra dans les plus brefs
+        délais
+      </p>
+    </div>
+
+    <div class="conteneur_items">
+      <div class="conteneur_coordonnee_principale">
+        <h2 class="titre_h2">Coordonnées :</h2>
+
+        <div class="conteneur_secondaire">
+          <div class="conteneur_icone"><img src="" alt="" /></div>
+          <h3 class="titre_h3">📍 Adresse :</h3>
+          <p class="paragraphe">
+            Centre Animalier de Rimouski <br />
+            277 Rue des Fabricants, Rimouski, Quebec G5M 0M7, Canada
+          </p>
+        </div>
+
+        <div class="conteneur_secondaire">
+          <div class="conteneur_icone"><img src="" alt="" /></div>
+          <h3 class="titre_h3">📞 Téléphone :</h3>
+          <p class="paragraphe">+1 418 555 0198</p>
+        </div>
+
+        <div class="conteneur_secondaire">
+          <div class="conteneur_icone"><img src="" alt="" /></div>
+          <h3 class="titre_h3">📧 Email :</h3>
+          <p class="paragraphe">contact@centre-animalier-rimouski.ca</p>
+        </div>
+
+        <div class="conteneur_secondaire">
+          <div class="conteneur_icone"><img src="" alt="" /></div>
+          <h3 class="titre_h3">🕒 Horaires :</h3>
+          <p class="paragraphe">
+            <strong>Lundi - Vendredi:</strong>09:00 – 12:00 <br />
+            13:00 – 16:00
+          </p>
+          <p class="paragraphe"><strong>Samedi:</strong>9h00 - 13h00</p>
+          <p class="paragraphe"><strong>Dimanche:</strong>Fermé</p>
+        </div>
+      </div>
+
+      <div class="conteneur_formulaire">
+        <form action="page_php.php" method="post">
+          <div class="div_nom_prenom">
+            <input
+              type="text"
+              id="formulaire_nom_prenom"
+              name="prenom"
+              placeholder="Miranto "
+              required="required"
+            />
+            <br />
+
+            <input
+              type="text"
+              id="formulaire_nom_prenom"
+              name="nom"
+              placeholder="RANDRIANAVALONA"
+              required="required"
+            />
+          </div>
+
+          <input
+            type="email"
+            id="formulaire_email_message"
+            placeholder="Email"
+            required="required"
+          />
+          <br />
+
+          <select name="Sujet" id="formulaire_option" class="menu_deroulante">
+            <option value="Sujet">Sujet</option>
+            <option value="Renseignement général">Renseignement général</option>
+            <option value="Adoption">Adoption</option>
+            <option value="Bénévolat">Bénévolat</option>
+            <option value="Famille d'accuiel">Famille d'accuiel</option>
+            <option value="Urgence animale">Urgence animal</option>
+          </select>
+          <br />
+
+          <textarea
+            name="message"
+            id="formulaire_email_message"
+            placeholder="Message ..."
+          ></textarea>
+          <br />
+
+          <input type="checkbox" name="formulaire" id="confidentialité" />
+          <label for="confidentialité"
+            >J’accepte que mes informations soient utilisées pour me
+            recontacter.
+          </label>
+          <br />
+
+          <input
+            type="button"
+            value="Envoyer le message"
+            class="bouton_envoyer"
+          />
+
+          <p class="message_de_confirmation">
+            Votre informations a bien été envoyer
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <div class="conteneur_aide_urgence">
+      <div class="conteneur_aide">
+        <h2>Pour les aides</h2>
+        <p class="paragraphe">
+          Nous traitons les demandes dans un délai de 24 à 48 heures. <br />
+          En cas d’urgence animale, merci de nous appeler directement.
+        </p>
+      </div>
+
+      <div class="conteneur_urgence">
+        <h2>Urgence animale</h2>
+        <p class="paragraphe">
+          Si vous trouvez un animal blessé ou en danger immédiat, veuillez nous
+          contacter par téléphone.
+        </p>
+        <p class="paragraphe">
+          Téléphone mis en évidence : <br />
+          📞 +1 418 555 0198
+        </p>
+      </div>
+    </div>
+
+    <div class="map">
+      <div class="conteneur_carte">
+        <img
+          src="Map Centre Animalier 3png.png"
+          alt="Carte du centre"
+          class="carte"
+        />
+      </div>
+
+      <div class="map-pin">
+        <a
+          href="https://maps.app.goo.gl/LJArqfpwdBGyo5c1A"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><input
+            type="button"
+            value="Voir sur la carte"
+            class="bouton_voir_sur_la_carte"
+        /></a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="paragragphe_footer">
+        Merci de votre intérêt pour le Centre Animalier de Rimouski. <br />
+        Votre message est important pour nous et contribue au bien-être des
+        animaux.
+      </p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

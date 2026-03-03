@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-bottom: 80px;
+}
+
+.header {
+  position: fixed;
+  top: -10px;
+  width: 97%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 25px;
+  flex-wrap: wrap;
+  background-color: white;
+  z-index: 1;
+}
+
+.div0 {
+  color: brown;
+}
+
+#para2 {
+  font-size: 10px;
+  letter-spacing: 15px;
+}
+
+.item_ul {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.item_li {
+  position: relative;
+  margin-top: 15px;
+  font-size: 12px;
+  text-align: center;
+  font-weight: bold;
+  list-style-type: none;
+  transition: 0.5s ease-out;
+}
+
+.item_li:hover,
+a:hover {
+  scale: 1.1;
+  color: brown;
+  cursor: pointer;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.div_grand_titre {
+  position: relative;
+  margin-top: 150px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.item_grand_titre {
+  transition: 1s ease;
+  opacity: 0;
+  transform: translateX(-200px);
+}
+
+.image_animalier {
+  transition: 1s ease;
+  opacity: 0;
+  transform: translateX(200px);
+}
+
+.show_item_grand_titre {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.show_photo_montage {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.photo_montage {
+  width: 550px;
+  margin-top: 25px;
+}
+
+.div_grand_titre input {
+  position: relative;
+  margin-top: 25px;
+  padding: 10px 25px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.5s ease-out;
+}
+
+.bouton:hover {
+  scale: 1.1;
+  cursor: pointer;
+  box-shadow: 10px 10px 5px rgb(159, 159, 159);
+}
+
+.h1_temoignage {
+  margin-top: 100px;
+  top: 100px;
+  position: relative;
+  text-align: center;
+}
+
+.concernant_centre {
+  margin-top: 250px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.photo_centre_animalier {
+  box-shadow: 5px 15px 15px gainsboro;
+  position: relative;
+  width: 500px;
+}
+
+.texte_sur_le_centre {
+  text-align: center;
+  position: relative;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  top: 45px;
+}
+
+.div_caramel,
+.div_maya,
+.div_pompon {
+  margin-top: 150px;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.div_caramel {
+  height: 50vh;
+}
+
+.sous_texte_caramel,
+.sous_texte_pompon {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.sous_texte_maya {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.photo_etoile {
+  position: relative;
+  width: 120px;
+}
+
+.photo_caramel,
+.photo_pompon {
+  padding: 15px;
+  box-shadow: 5px 5px 15px gainsboro;
+  position: relative;
+  width: 450px;
+}
+
+.photo_maya {
+  padding: 15px;
+  box-shadow: 5px 5px 15px gainsboro;
+  position: relative;
+  width: 450px;
+}
+
+.body_blur {
+  filter: blur(10px);
+  scale: 0.8;
+  transition: 1s ease;
+}
+
+.div_popup_photo_caramel {
+  text-align: center;
+  position: fixed;
+  flex-wrap: wrap;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  justify-content: space-evenly;
+  align-items: center;
+  width: 1200px;
+  height: 500px;
+  border: 5px ridge rgba(220, 220, 220, 0.399);
+  background-color: rgb(255, 255, 255);
+  transition: 100s ease-in-out;
+}
+
+.bouton_exit {
+  cursor: pointer;
+  position: relative;
+  top: -200px;
+  left: 20px;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  border-color: bisque;
+  background-color: bisque;
+  transform: rotate(12deg);
+}
+
+.photo_hover {
+  transition: 0.5s ease;
+}
+
+.photo_hover:hover {
+  cursor: grab;
+  transform: rotate(12deg);
+}
+
+span {
+  color: rgba(0, 0, 255, 0.716);
+  cursor: pointer;
+}
+
+@media screen and (min-width: 374px) and (max-width: 950px) {
+  body {
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .header,
+  .item_ul {
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .div0 {
+    text-align: center;
+  }
+  .div_grand_titre {
+    margin-top: 250px;
+  }
+  .item_grand_titre {
+    margin-bottom: 100px;
+    text-align: center;
+  }
+  .photo_montage {
+    width: 450px;
+  }
+  .photo_caramel,
+  .photo_pompon,
+  .photo_maya,
+  .photo_centre_animalier {
+    width: 350px;
+  }
+}
+
+@media screen and (min-width: 951px) and (max-width: 1200px) {
+  .header,
+  .item_ul {
+    left: -1%;
+    padding: 15px;
+    justify-content: center;
+  }
+  .div0 {
+    text-align: center;
+  }
+  .div_grand_titre {
+    margin-top: 250px;
+  }
+  .item_grand_titre {
+    margin-bottom: 100px;
+    text-align: center;
+  }
+}
